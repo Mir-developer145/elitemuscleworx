@@ -1,0 +1,6 @@
+{
+  "name": "Elite Muscleworx",
+  "description": "Medical massage, sports massage, and performance therapy in Rockledge, FL. Precision Therapy. Elite Results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
